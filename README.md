@@ -35,11 +35,13 @@ TAVILY_API_KEY=
 qweather_api_key=
 qweather_api_host=
 google_maps_api_key=
+bark_push_url=
 ```
 
 QWeather requires both an API key and your dedicated API Host from QWeather Console Settings. Do not use legacy shared hosts such as `devapi.qweather.com`.
 The app reads QWeather variable names case-insensitively, but lowercase `qweather_api_host` is recommended.
 Google Maps routing requires `google_maps_api_key` and an enabled Google Maps Routes API in the same Google Cloud project.
+Bark daily push uses `bark_push_url` or `bark_device_key`; see `bark/README.md`.
 
 ## Run
 
@@ -78,3 +80,15 @@ When a Skill is used, the CLI displays a short trace before the model answer:
 ```bash
 python -m unittest discover -s tests
 ```
+
+## Bark Daily Weather Push
+
+The `bark/` folder contains a standalone daily push workflow:
+
+```bash
+python bark/test_push.py
+python bark/test_push.py --daily-weather
+python bark/install_launchd.py
+```
+
+The launchd job runs every day at 07:00 local time and pushes IP-based weather plus daily clothing and travel advice.
