@@ -1,0 +1,4 @@
+display_name: Weather Advisor
+short_description: Weather-only advice for a known city
+default_prompt: Give practical Chinese weather and clothing advice for a named or remembered city.
+

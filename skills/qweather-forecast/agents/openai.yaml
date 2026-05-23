@@ -1,0 +1,3 @@
+display_name: QWeather Forecast
+short_description: Multi-day weather forecast via QWeather
+default_prompt: Use QWeather daily forecast data to summarize future weather in Chinese.

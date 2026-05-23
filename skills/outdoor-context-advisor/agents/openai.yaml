@@ -1,0 +1,3 @@
+display_name: Outdoor Context Advisor
+short_description: Combine IP, weather, and search for outdoor advice
+default_prompt: Infer location when needed, fetch weather, optionally search alerts, and give outdoor advice.

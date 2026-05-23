@@ -1,0 +1,4 @@
+display_name: IP Location
+short_description: IP lookup and approximate network location
+default_prompt: Explain IP location, timezone, ISP, and network metadata in Chinese.
+

@@ -1,0 +1,4 @@
+display_name: Web Search
+short_description: Tavily-backed current web lookup
+default_prompt: Search the web with Tavily and summarize current information in Chinese.
+

@@ -1,0 +1,3 @@
+display_name: Google Maps Route Planner
+short_description: Route planning with Google Maps Routes API
+default_prompt: Plan a route with Google Maps and summarize distance, duration, and steps in Chinese.
